@@ -1,0 +1,6 @@
+{
+  "name": "Tamil Box Live",
+  "description": "A professional Android Live TV and movie app with HLS/DASH ExoPlayer streaming, wishlist, dynamic categories, search, player gestures, and a modern light JioHotstar UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
